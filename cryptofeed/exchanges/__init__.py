@@ -38,6 +38,7 @@ from .hitbtc import HitBTC
 from .huobi import Huobi
 from .huobi_dm import HuobiDM
 from .huobi_swap import HuobiSwap
+from .hyperliquid import Hyperliquid
 from .independent_reserve import IndependentReserve
 from .kraken import Kraken
 from .kraken_futures import KrakenFutures
@@ -81,6 +82,7 @@ EXCHANGE_MAP = {
     HUOBI_DM: HuobiDM,
     HUOBI_SWAP: HuobiSwap,
     HUOBI: Huobi,
+    HYPERLIQUID: Hyperliquid,
     INDEPENDENT_RESERVE: IndependentReserve,
     KRAKEN_FUTURES: KrakenFutures,
     KRAKEN: Kraken,
